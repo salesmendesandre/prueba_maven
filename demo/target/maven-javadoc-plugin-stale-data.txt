@@ -1,0 +1,46 @@
+@options
+@packages
+-classpath
+'/Users/andre/.m2/repository/com/google/code/gson/gson/2.15.0/gson-2.15.0.jar:/Users/andre/.m2/repository/com/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.jar'
+-encoding
+'UTF-8'
+-protected
+-source
+'1.8'
+-sourcepath
+'/Users/andre/Desktop/prueba_maven/demo/src/main/java'
+-author
+-bottom
+'Copyright &#169; 1980. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'/Users/andre/Desktop/prueba_maven/demo/target/site/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'demo 1.0-SNAPSHOT API'
+-linkoffline
+'https://docs.oracle.com/javase/8/docs/api' '/Users/andre/Desktop/prueba_maven/demo/target/javadoc-bundle-options'
+-notimestamp
+-use
+-version
+-windowtitle
+'demo 1.0-SNAPSHOT API'
+es.usal.prograiii
+/Users/andre/.m2/repository/com/google/code/gson/gson/2.15.0/gson-2.15.0.jar = 1792805018000
+/Users/andre/.m2/repository/com/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.jar = 1781087668000
+/Users/andre/Desktop/prueba_maven/demo/src/main/java = 1796918462000
+/Users/andre/Desktop/prueba_maven/demo/target/site/apidocs/tag-search-index.js = 1796918465029
+/Users/andre/Desktop/prueba_maven/demo/target/site/apidocs/overview-tree.html = 1796918465023
+/Users/andre/Desktop/prueba_maven/demo/target/site/apidocs/module-search-index.js = 1796918465029
+/Users/andre/Desktop/prueba_maven/demo/target/site/apidocs/index.html = 1796918465034
+/Users/andre/Desktop/prueba_maven/demo/target/site/apidocs/package-search-index.js = 1796918465029
+/Users/andre/Desktop/prueba_maven/demo/target/site/apidocs/index-all.html = 1796918465033
+/Users/andre/Desktop/prueba_maven/demo/target/site/apidocs/allpackages-index.html = 1796918465028
+/Users/andre/Desktop/prueba_maven/demo/target/site/apidocs/member-search-index.js = 1796918465029
+/Users/andre/Desktop/prueba_maven/demo/target/site/apidocs/help-doc.html = 1796918465039
+/Users/andre/Desktop/prueba_maven/demo/target/site/apidocs/element-list = 1796918465013
+/Users/andre/Desktop/prueba_maven/demo/target/site/apidocs/search.html = 1796918465034
+/Users/andre/Desktop/prueba_maven/demo/target/site/apidocs/allclasses-index.html = 1796918465027
+/Users/andre/Desktop/prueba_maven/demo/target/site/apidocs/type-search-index.js = 1796918465029
